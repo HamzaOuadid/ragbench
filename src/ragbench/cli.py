@@ -8,6 +8,7 @@ import typer
 
 from ragbench.embed import DEFAULT_MODEL
 from ragbench.eval import evaluate as evaluate_fn
+from ragbench.gate import check_regression, load_json, parse_fail_below
 from ragbench.ingest import ingest as ingest_fn
 from ragbench.storage import Index
 
@@ -36,18 +37,34 @@ def eval(
     k: str = typer.Option("5,10", "--k", help="Comma-separated cutoffs, e.g. 5,10"),
     rerank: bool = typer.Option(False, "--rerank", help="Add a cross-encoder reranked hybrid pass"),
     out: str = typer.Option(None, "--out", help="Write full JSON result here (default: stdout summary only)"),
+    baseline: str = typer.Option(None, "--baseline", help="Committed baseline JSON (from a prior --out run) to gate against"),
+    fail_below: str = typer.Option(None, "--fail-below", help="e.g. '-2pt' -- exit 1 if hybrid recall@5 drops more than this many points"),
+    gate_retriever: str = typer.Option("hybrid", "--gate-retriever", help="Which retriever's metric to gate on"),
+    gate_metric: str = typer.Option("recall_at_5", "--gate-metric", help="Which metric to gate on"),
 ):
     """Evaluate dense/sparse/hybrid (and optionally reranked) retrieval quality."""
     ks = [int(x) for x in k.split(",") if x.strip()]
     index = Index(index_dir)
     result = evaluate_fn(index, queries, ks=ks, rerank=rerank)
+    result_dict = result.to_dict(include_per_query=True)
 
     _print_comparison_table(result)
 
     if out:
         with open(out, "w", encoding="utf-8") as f:
-            json.dump(result.to_dict(include_per_query=True), f, indent=2)
+            json.dump(result_dict, f, indent=2)
         typer.echo(f"\nFull results written to {out}")
+
+    if baseline:
+        if not fail_below:
+            raise typer.BadParameter("--baseline requires --fail-below (e.g. --fail-below -2pt)")
+        threshold = parse_fail_below(fail_below)
+        gate = check_regression(
+            load_json(baseline), result_dict, retriever=gate_retriever, metric=gate_metric, fail_below_pts=threshold
+        )
+        typer.echo(f"\n[gate] {gate.message}")
+        if not gate.passed:
+            raise typer.Exit(code=1)
 
 
 def _print_comparison_table(result) -> None:

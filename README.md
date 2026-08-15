@@ -44,6 +44,15 @@ A query with an empty `relevant_chunk_ids` is excluded from recall/MRR averages 
 
 Pass `--rerank` to add a `hybrid+rerank` row: a cross-encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`) rescoring the hybrid retriever's top candidates. If the reranker model can't be loaded (offline, download fails), it degrades gracefully — a warning is printed once and the unreranked hybrid order is used instead of crashing the run.
 
+### CI regression gate
+
+```bash
+ragbench eval ./index --queries queries.jsonl --out result.json \
+  --baseline baseline.json --fail-below -2pt
+```
+
+Compares `hybrid`'s `recall_at_5` (configurable via `--gate-retriever`/`--gate-metric`) against a committed baseline JSON (the `--out` of a previous run). Exits `1` if it dropped by more than the threshold (`-2pt` = 2 percentage points), so a CI job can gate a PR on retrieval-quality regression instead of eyeballing numbers. `--baseline` requires `--fail-below`.
+
 ## Architecture
 
 - `loaders.py` — pdf/md/txt loader behind a pluggable interface (`register_loader`)
@@ -55,6 +64,7 @@ Pass `--rerank` to add a `hybrid+rerank` row: a cross-encoder (`cross-encoder/ms
 - `metrics.py` — recall@k / precision@k / MRR, pure functions, unit-tested against hand-computed values
 - `rerank.py` — optional cross-encoder reranking stage, degrades gracefully if the model is unavailable
 - `eval.py` — runs a labelled query set through each retriever, scores it, measures p50/p95 latency
+- `gate.py` — compares an eval run's JSON output against a committed baseline, the `--fail-below` CI gate
 - `ingest.py` — orchestrates loader → chunker → embedder → storage, streaming in batches
 - `cli.py` — Typer CLI (`ragbench ingest`, `ragbench eval`, more commands landing incrementally)
 
