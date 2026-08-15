@@ -32,6 +32,16 @@ Walks `./docs` for `.pdf`/`.md`/`.txt` files, chunks them (configurable `--chunk
 
 Empty files and unsupported extensions are skipped, not treated as errors. Corrupt PDFs are skipped with a warning rather than aborting the whole run.
 
+### Evaluate retrieval quality
+
+```bash
+ragbench eval ./index --queries queries.jsonl --k 5,10
+```
+
+`queries.jsonl` is line-delimited `{query_id, query_text, relevant_chunk_ids: [...]}` (chunk IDs come from `index/index.db`, assigned in deterministic ingestion order). Prints a comparison table across dense/sparse/hybrid retrievers: recall@k, precision@k, MRR, p50/p95 latency. Pass `--out result.json` to also write the full per-query breakdown (not just aggregates) for CI/audit consumption.
+
+A query with an empty `relevant_chunk_ids` is excluded from recall/MRR averages (undefined, not divide-by-zero) and counted in `n_excluded` rather than silently skewing the numbers.
+
 ## Architecture
 
 - `loaders.py` — pdf/md/txt loader behind a pluggable interface (`register_loader`)
@@ -40,8 +50,10 @@ Empty files and unsupported extensions are skipped, not treated as errors. Corru
 - `sparse.py` — BM25 index build/search/persist (`rank_bm25`)
 - `storage.py` — SQLite schema for documents/chunks/embeddings/eval_runs
 - `retrieve.py` — `DenseRetriever`, `SparseRetriever`, `HybridRetriever` (RRF fusion) behind one interface
+- `metrics.py` — recall@k / precision@k / MRR, pure functions, unit-tested against hand-computed values
+- `eval.py` — runs a labelled query set through each retriever, scores it, measures p50/p95 latency
 - `ingest.py` — orchestrates loader → chunker → embedder → storage, streaming in batches
-- `cli.py` — Typer CLI (`ragbench ingest`, more commands landing incrementally)
+- `cli.py` — Typer CLI (`ragbench ingest`, `ragbench eval`, more commands landing incrementally)
 
 ## License
 

@@ -2,10 +2,14 @@
 
 from __future__ import annotations
 
+import json
+
 import typer
 
 from ragbench.embed import DEFAULT_MODEL
+from ragbench.eval import evaluate as evaluate_fn
 from ragbench.ingest import ingest as ingest_fn
+from ragbench.storage import Index
 
 app = typer.Typer(help="Benchmark dense vs. sparse vs. hybrid vs. reranked retrieval.")
 
@@ -23,6 +27,40 @@ def ingest(
     with index.connect() as conn:
         n_chunks = index.chunk_count(conn)
     typer.echo(f"Ingested {n_chunks} chunks into {out}")
+
+
+@app.command()
+def eval(
+    index_dir: str = typer.Argument(..., help="Index directory produced by `ragbench ingest`"),
+    queries: str = typer.Option(..., "--queries", help="Labelled query set (.jsonl)"),
+    k: str = typer.Option("5,10", "--k", help="Comma-separated cutoffs, e.g. 5,10"),
+    out: str = typer.Option(None, "--out", help="Write full JSON result here (default: stdout summary only)"),
+):
+    """Evaluate dense/sparse/hybrid retrieval quality against a labelled query set."""
+    ks = [int(x) for x in k.split(",") if x.strip()]
+    index = Index(index_dir)
+    result = evaluate_fn(index, queries, ks=ks)
+
+    _print_comparison_table(result)
+
+    if out:
+        with open(out, "w", encoding="utf-8") as f:
+            json.dump(result.to_dict(include_per_query=True), f, indent=2)
+        typer.echo(f"\nFull results written to {out}")
+
+
+def _print_comparison_table(result) -> None:
+    ks = next(iter(result.results.values())).ks
+    header = ["retriever"] + [f"recall@{k}" for k in ks] + [f"prec@{k}" for k in ks] + ["mrr", "p50_ms", "p95_ms"]
+    typer.echo("  ".join(f"{h:>12}" for h in header))
+    for name, r in result.results.items():
+        row = (
+            [name]
+            + [f"{r.recall_at_k[k]:.3f}" for k in ks]
+            + [f"{r.precision_at_k[k]:.3f}" for k in ks]
+            + [f"{r.mrr:.3f}", f"{r.p50_latency_ms:.1f}", f"{r.p95_latency_ms:.1f}"]
+        )
+        typer.echo("  ".join(f"{c:>12}" for c in row))
 
 
 if __name__ == "__main__":
