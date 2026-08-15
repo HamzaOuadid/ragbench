@@ -34,12 +34,13 @@ def eval(
     index_dir: str = typer.Argument(..., help="Index directory produced by `ragbench ingest`"),
     queries: str = typer.Option(..., "--queries", help="Labelled query set (.jsonl)"),
     k: str = typer.Option("5,10", "--k", help="Comma-separated cutoffs, e.g. 5,10"),
+    rerank: bool = typer.Option(False, "--rerank", help="Add a cross-encoder reranked hybrid pass"),
     out: str = typer.Option(None, "--out", help="Write full JSON result here (default: stdout summary only)"),
 ):
-    """Evaluate dense/sparse/hybrid retrieval quality against a labelled query set."""
+    """Evaluate dense/sparse/hybrid (and optionally reranked) retrieval quality."""
     ks = [int(x) for x in k.split(",") if x.strip()]
     index = Index(index_dir)
-    result = evaluate_fn(index, queries, ks=ks)
+    result = evaluate_fn(index, queries, ks=ks, rerank=rerank)
 
     _print_comparison_table(result)
 

@@ -75,6 +75,19 @@ def test_eval_query_with_zero_relevant_chunks_is_excluded_not_crashed(tmp_path: 
     assert r.recall_at_k[5] == 0.0  # no scored queries -> defined as 0, not NaN/crash
 
 
+def test_eval_with_rerank_adds_hybrid_rerank_retriever(tmp_path: Path):
+    index, ids = _build_fixture_index(tmp_path)
+    queries_path = tmp_path / "queries.jsonl"
+    with open(queries_path, "w", encoding="utf-8") as f:
+        f.write(json.dumps({
+            "query_id": "q1", "query_text": "fermented sourdough yeast", "relevant_chunk_ids": [ids["bread"]],
+        }) + "\n")
+
+    result = evaluate(index, queries_path, ks=[5], rerank=True)
+    assert "hybrid+rerank" in result.results
+    assert result.results["hybrid+rerank"].n_queries == 1
+
+
 def test_to_dict_includes_methodology_not_just_aggregates(tmp_path: Path):
     index, ids = _build_fixture_index(tmp_path)
     queries_path = tmp_path / "queries.jsonl"

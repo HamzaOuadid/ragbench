@@ -42,6 +42,8 @@ ragbench eval ./index --queries queries.jsonl --k 5,10
 
 A query with an empty `relevant_chunk_ids` is excluded from recall/MRR averages (undefined, not divide-by-zero) and counted in `n_excluded` rather than silently skewing the numbers.
 
+Pass `--rerank` to add a `hybrid+rerank` row: a cross-encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`) rescoring the hybrid retriever's top candidates. If the reranker model can't be loaded (offline, download fails), it degrades gracefully — a warning is printed once and the unreranked hybrid order is used instead of crashing the run.
+
 ## Architecture
 
 - `loaders.py` — pdf/md/txt loader behind a pluggable interface (`register_loader`)
@@ -51,6 +53,7 @@ A query with an empty `relevant_chunk_ids` is excluded from recall/MRR averages 
 - `storage.py` — SQLite schema for documents/chunks/embeddings/eval_runs
 - `retrieve.py` — `DenseRetriever`, `SparseRetriever`, `HybridRetriever` (RRF fusion) behind one interface
 - `metrics.py` — recall@k / precision@k / MRR, pure functions, unit-tested against hand-computed values
+- `rerank.py` — optional cross-encoder reranking stage, degrades gracefully if the model is unavailable
 - `eval.py` — runs a labelled query set through each retriever, scores it, measures p50/p95 latency
 - `ingest.py` — orchestrates loader → chunker → embedder → storage, streaming in batches
 - `cli.py` — Typer CLI (`ragbench ingest`, `ragbench eval`, more commands landing incrementally)
