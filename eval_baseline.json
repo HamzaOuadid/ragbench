@@ -1,0 +1,2255 @@
+{
+  "corpus_chunk_count": 808,
+  "query_count": 18,
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "retrievers": {
+    "dense": {
+      "retriever": "dense",
+      "n_queries": 18,
+      "n_excluded": 0,
+      "mrr": 0.17592592592592593,
+      "p50_latency_ms": 10.143800027435645,
+      "p95_latency_ms": 29.63949998957105,
+      "recall_at_k": {
+        "5": 0.2777777777777778,
+        "10": 0.2777777777777778
+      },
+      "precision_at_k": {
+        "5": 0.06666666666666668,
+        "10": 0.03333333333333334
+      },
+      "per_query": [
+        {
+          "query_id": "q01",
+          "query_text": "The famous opening line about a wealthy single man wanting a wife",
+          "retrieved": [
+            33,
+            31,
+            32,
+            37,
+            729,
+            686,
+            34,
+            85,
+            335,
+            611
+          ],
+          "relevant": [
+            31
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.5,
+          "latency_ms": 19215.333200001623,
+          "excluded": false
+        },
+        {
+          "query_id": "q02",
+          "query_text": "Mrs. Bennet excitedly tells her husband that Netherfield has been rented",
+          "retrieved": [
+            120,
+            145,
+            32,
+            546,
+            582,
+            38,
+            44,
+            63,
+            69,
+            586
+          ],
+          "relevant": [
+            32
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 29.63949998957105,
+          "excluded": false
+        },
+        {
+          "query_id": "q03",
+          "query_text": "Darcy passionately declares his love and admiration despite his objections",
+          "retrieved": [
+            750,
+            734,
+            157,
+            736,
+            187,
+            533,
+            723,
+            733,
+            725,
+            798
+          ],
+          "relevant": [
+            740
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 10.39789998321794,
+          "excluded": false
+        },
+        {
+          "query_id": "q04",
+          "query_text": "Darcy leaves abruptly after his marriage proposal is refused",
+          "retrieved": [
+            104,
+            103,
+            142,
+            187,
+            529,
+            157,
+            733,
+            297,
+            749,
+            96
+          ],
+          "relevant": [
+            49
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 12.03199999872595,
+          "excluded": false
+        },
+        {
+          "query_id": "q05",
+          "query_text": "Jane says she is the happiest person in the world after getting engaged",
+          "retrieved": [
+            134,
+            250,
+            249,
+            247,
+            351,
+            169,
+            603,
+            417,
+            617,
+            481
+          ],
+          "relevant": [
+            228
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 10.06459997734055,
+          "excluded": false
+        },
+        {
+          "query_id": "q06",
+          "query_text": "A description of Mr. Collins as lacking good sense",
+          "retrieved": [
+            16,
+            15,
+            511,
+            321,
+            18,
+            592,
+            719,
+            595,
+            584,
+            570
+          ],
+          "relevant": [
+            511
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 9.317199990618974,
+          "excluded": false
+        },
+        {
+          "query_id": "q07",
+          "query_text": "Mrs. Bennet calls her daughter a stubborn, headstrong girl",
+          "retrieved": [
+            39,
+            584,
+            38,
+            62,
+            69,
+            179,
+            521,
+            622,
+            331,
+            582
+          ],
+          "relevant": [
+            187
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 9.753000020282343,
+          "excluded": false
+        },
+        {
+          "query_id": "q08",
+          "query_text": "Elizabeth is mortified into silence during Mr. Collins's proposal",
+          "retrieved": [
+            705,
+            584,
+            592,
+            204,
+            618,
+            595,
+            649,
+            693,
+            616,
+            620
+          ],
+          "relevant": [
+            208,
+            209
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 12.503000005381182,
+          "excluded": false
+        },
+        {
+          "query_id": "q09",
+          "query_text": "Elizabeth admires the woods surrounding the Pemberley estate",
+          "retrieved": [
+            381,
+            382,
+            378,
+            397,
+            379,
+            280,
+            383,
+            441,
+            281,
+            423
+          ],
+          "relevant": [
+            381
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 10.03939998918213,
+          "excluded": false
+        },
+        {
+          "query_id": "q10",
+          "query_text": "Someone praised for being able to do things quickly and efficiently",
+          "retrieved": [
+            392,
+            282,
+            692,
+            525,
+            16,
+            496,
+            643,
+            80,
+            325,
+            55
+          ],
+          "relevant": [
+            289
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 10.143800027435645,
+          "excluded": false
+        },
+        {
+          "query_id": "q11",
+          "query_text": "Her painful feelings became even more acute",
+          "retrieved": [
+            741,
+            740,
+            134,
+            209,
+            660,
+            205,
+            487,
+            169,
+            413,
+            738
+          ],
+          "relevant": [
+            781
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 10.608100012177601,
+          "excluded": false
+        },
+        {
+          "query_id": "q12",
+          "query_text": "A discussion of how vanity and pride differ from one another",
+          "retrieved": [
+            245,
+            536,
+            244,
+            308,
+            424,
+            741,
+            633,
+            7,
+            328,
+            1
+          ],
+          "relevant": [
+            244,
+            245
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.4,
+            "10": 0.2
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 10.536800022237003,
+          "excluded": false
+        },
+        {
+          "query_id": "q13",
+          "query_text": "Facing a distressing choice between two bad options",
+          "retrieved": [
+            346,
+            744,
+            638,
+            292,
+            502,
+            741,
+            457,
+            75,
+            135,
+            585
+          ],
+          "relevant": [
+            587
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 9.649400017224252,
+          "excluded": false
+        },
+        {
+          "query_id": "q14",
+          "query_text": "A character is remembered as the wisest and best man someone knew",
+          "retrieved": [
+            55,
+            515,
+            392,
+            388,
+            37,
+            525,
+            772,
+            16,
+            369,
+            498
+          ],
+          "relevant": [
+            307
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 11.28090001293458,
+          "excluded": false
+        },
+        {
+          "query_id": "q15",
+          "query_text": "Someone reflects that they will never truly know their own temper until tested",
+          "retrieved": [
+            308,
+            741,
+            309,
+            635,
+            532,
+            244,
+            290,
+            245,
+            307,
+            146
+          ],
+          "relevant": [
+            176
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 9.603000013157725,
+          "excluded": false
+        },
+        {
+          "query_id": "q16",
+          "query_text": "Darcy admits he has behaved selfishly his entire life",
+          "retrieved": [
+            728,
+            529,
+            535,
+            746,
+            787,
+            544,
+            533,
+            157,
+            734,
+            349
+          ],
+          "relevant": [
+            214,
+            215
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 8.893100020941347,
+          "excluded": false
+        },
+        {
+          "query_id": "q17",
+          "query_text": "Soldiers from the militia are stationed near Meryton",
+          "retrieved": [
+            262,
+            374,
+            478,
+            82,
+            270,
+            83,
+            498,
+            355,
+            530,
+            261
+          ],
+          "relevant": [
+            81,
+            505
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 8.281599992187694,
+          "excluded": false
+        },
+        {
+          "query_id": "q18",
+          "query_text": "The Bennet family estate is entailed away to a male heir",
+          "retrieved": [
+            72,
+            628,
+            38,
+            261,
+            73,
+            512,
+            123,
+            200,
+            77,
+            32
+          ],
+          "relevant": [
+            315
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 11.503000016091391,
+          "excluded": false
+        }
+      ]
+    },
+    "sparse": {
+      "retriever": "sparse",
+      "n_queries": 18,
+      "n_excluded": 0,
+      "mrr": 0.27182539682539686,
+      "p50_latency_ms": 2.6205000176560134,
+      "p95_latency_ms": 3.780800005188212,
+      "recall_at_k": {
+        "5": 0.4444444444444444,
+        "10": 0.4722222222222222
+      },
+      "precision_at_k": {
+        "5": 0.09999999999999999,
+        "10": 0.05555555555555555
+      },
+      "per_query": [
+        {
+          "query_id": "q01",
+          "query_text": "The famous opening line about a wealthy single man wanting a wife",
+          "retrieved": [
+            33,
+            370,
+            31,
+            369,
+            497,
+            315,
+            32,
+            242,
+            454,
+            110
+          ],
+          "relevant": [
+            31
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 3.883600002154708,
+          "excluded": false
+        },
+        {
+          "query_id": "q02",
+          "query_text": "Mrs. Bennet excitedly tells her husband that Netherfield has been rented",
+          "retrieved": [
+            604,
+            43,
+            119,
+            145,
+            232,
+            588,
+            23,
+            77,
+            311,
+            61
+          ],
+          "relevant": [
+            32
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 3.313299996079877,
+          "excluded": false
+        },
+        {
+          "query_id": "q03",
+          "query_text": "Darcy passionately declares his love and admiration despite his objections",
+          "retrieved": [
+            750,
+            586,
+            736,
+            723,
+            735,
+            260,
+            724,
+            733,
+            722,
+            780
+          ],
+          "relevant": [
+            740
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.2179999796207994,
+          "excluded": false
+        },
+        {
+          "query_id": "q04",
+          "query_text": "Darcy leaves abruptly after his marriage proposal is refused",
+          "retrieved": [
+            142,
+            734,
+            288,
+            83,
+            587,
+            70,
+            73,
+            285,
+            186,
+            127
+          ],
+          "relevant": [
+            49
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 3.0744000105187297,
+          "excluded": false
+        },
+        {
+          "query_id": "q05",
+          "query_text": "Jane says she is the happiest person in the world after getting engaged",
+          "retrieved": [
+            168,
+            88,
+            62,
+            228,
+            319,
+            758,
+            695,
+            169,
+            352,
+            185
+          ],
+          "relevant": [
+            228
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.25,
+          "latency_ms": 2.724199992371723,
+          "excluded": false
+        },
+        {
+          "query_id": "q06",
+          "query_text": "A description of Mr. Collins as lacking good sense",
+          "retrieved": [
+            24,
+            522,
+            17,
+            23,
+            665,
+            18,
+            790,
+            719,
+            377,
+            11
+          ],
+          "relevant": [
+            511
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.2547999978996813,
+          "excluded": false
+        },
+        {
+          "query_id": "q07",
+          "query_text": "Mrs. Bennet calls her daughter a stubborn, headstrong girl",
+          "retrieved": [
+            585,
+            584,
+            187,
+            60,
+            50,
+            464,
+            77,
+            482,
+            172,
+            685
+          ],
+          "relevant": [
+            187
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 1.9196999783162028,
+          "excluded": false
+        },
+        {
+          "query_id": "q08",
+          "query_text": "Elizabeth is mortified into silence during Mr. Collins's proposal",
+          "retrieved": [
+            700,
+            204,
+            548,
+            405,
+            69,
+            549,
+            433,
+            661,
+            608,
+            595
+          ],
+          "relevant": [
+            208,
+            209
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.0592999935615808,
+          "excluded": false
+        },
+        {
+          "query_id": "q09",
+          "query_text": "Elizabeth admires the woods surrounding the Pemberley estate",
+          "retrieved": [
+            381,
+            378,
+            239,
+            379,
+            398,
+            397,
+            645,
+            644,
+            426,
+            399
+          ],
+          "relevant": [
+            381
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 1.6929999983403832,
+          "excluded": false
+        },
+        {
+          "query_id": "q10",
+          "query_text": "Someone praised for being able to do things quickly and efficiently",
+          "retrieved": [
+            323,
+            113,
+            399,
+            61,
+            577,
+            807,
+            751,
+            753,
+            711,
+            75
+          ],
+          "relevant": [
+            289
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.793699997710064,
+          "excluded": false
+        },
+        {
+          "query_id": "q11",
+          "query_text": "Her painful feelings became even more acute",
+          "retrieved": [
+            414,
+            743,
+            781,
+            209,
+            798,
+            682,
+            233,
+            498,
+            129,
+            625
+          ],
+          "relevant": [
+            781
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 3.05949998437427,
+          "excluded": false
+        },
+        {
+          "query_id": "q12",
+          "query_text": "A discussion of how vanity and pride differ from one another",
+          "retrieved": [
+            244,
+            245,
+            307,
+            735,
+            308,
+            789,
+            736,
+            595,
+            111,
+            760
+          ],
+          "relevant": [
+            244,
+            245
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.4,
+            "10": 0.2
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.017500013811514,
+          "excluded": false
+        },
+        {
+          "query_id": "q13",
+          "query_text": "Facing a distressing choice between two bad options",
+          "retrieved": [
+            346,
+            154,
+            23,
+            618,
+            453,
+            241,
+            1,
+            345,
+            455,
+            22
+          ],
+          "relevant": [
+            587
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.6205000176560134,
+          "excluded": false
+        },
+        {
+          "query_id": "q14",
+          "query_text": "A character is remembered as the wisest and best man someone knew",
+          "retrieved": [
+            307,
+            392,
+            391,
+            786,
+            450,
+            719,
+            348,
+            491,
+            389,
+            449
+          ],
+          "relevant": [
+            307
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3.780800005188212,
+          "excluded": false
+        },
+        {
+          "query_id": "q15",
+          "query_text": "Someone reflects that they will never truly know their own temper until tested",
+          "retrieved": [
+            767,
+            523,
+            113,
+            457,
+            156,
+            202,
+            306,
+            11,
+            36,
+            585
+          ],
+          "relevant": [
+            176
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 3.3432999916840345,
+          "excluded": false
+        },
+        {
+          "query_id": "q16",
+          "query_text": "Darcy admits he has behaved selfishly his entire life",
+          "retrieved": [
+            408,
+            409,
+            476,
+            145,
+            717,
+            775,
+            557,
+            407,
+            725,
+            774
+          ],
+          "relevant": [
+            214,
+            215
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 2.139099990017712,
+          "excluded": false
+        },
+        {
+          "query_id": "q17",
+          "query_text": "Soldiers from the militia are stationed near Meryton",
+          "retrieved": [
+            753,
+            710,
+            262,
+            446,
+            445,
+            281,
+            505,
+            82,
+            478,
+            596
+          ],
+          "relevant": [
+            81,
+            505
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.5
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.14285714285714285,
+          "latency_ms": 1.867600018158555,
+          "excluded": false
+        },
+        {
+          "query_id": "q18",
+          "query_text": "The Bennet family estate is entailed away to a male heir",
+          "retrieved": [
+            261,
+            315,
+            649,
+            658,
+            322,
+            354,
+            316,
+            627,
+            527,
+            628
+          ],
+          "relevant": [
+            315
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.5,
+          "latency_ms": 2.264700015075505,
+          "excluded": false
+        }
+      ]
+    },
+    "hybrid": {
+      "retriever": "hybrid",
+      "n_queries": 18,
+      "n_excluded": 0,
+      "mrr": 0.18441358024691357,
+      "p50_latency_ms": 14.106100017670542,
+      "p95_latency_ms": 17.43129998794757,
+      "recall_at_k": {
+        "5": 0.2777777777777778,
+        "10": 0.3611111111111111
+      },
+      "precision_at_k": {
+        "5": 0.06666666666666668,
+        "10": 0.04444444444444444
+      },
+      "per_query": [
+        {
+          "query_id": "q01",
+          "query_text": "The famous opening line about a wealthy single man wanting a wife",
+          "retrieved": [
+            33,
+            31,
+            32,
+            242,
+            369,
+            433,
+            141,
+            243,
+            41,
+            370
+          ],
+          "relevant": [
+            31
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.5,
+          "latency_ms": 12.455999996745959,
+          "excluded": false
+        },
+        {
+          "query_id": "q02",
+          "query_text": "Mrs. Bennet excitedly tells her husband that Netherfield has been rented",
+          "retrieved": [
+            145,
+            43,
+            32,
+            588,
+            311,
+            61,
+            232,
+            120,
+            69,
+            77
+          ],
+          "relevant": [
+            32
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 14.106100017670542,
+          "excluded": false
+        },
+        {
+          "query_id": "q03",
+          "query_text": "Darcy passionately declares his love and admiration despite his objections",
+          "retrieved": [
+            750,
+            736,
+            723,
+            733,
+            780,
+            425,
+            586,
+            734,
+            157,
+            187
+          ],
+          "relevant": [
+            740
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 13.18480001646094,
+          "excluded": false
+        },
+        {
+          "query_id": "q04",
+          "query_text": "Darcy leaves abruptly after his marriage proposal is refused",
+          "retrieved": [
+            142,
+            734,
+            786,
+            187,
+            661,
+            186,
+            104,
+            785,
+            733,
+            420
+          ],
+          "relevant": [
+            49
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 14.387199975317344,
+          "excluded": false
+        },
+        {
+          "query_id": "q05",
+          "query_text": "Jane says she is the happiest person in the world after getting engaged",
+          "retrieved": [
+            169,
+            247,
+            134,
+            352,
+            168,
+            170,
+            481,
+            372,
+            606,
+            149
+          ],
+          "relevant": [
+            228
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 15.744000003905967,
+          "excluded": false
+        },
+        {
+          "query_id": "q06",
+          "query_text": "A description of Mr. Collins as lacking good sense",
+          "retrieved": [
+            18,
+            719,
+            522,
+            511,
+            592,
+            802,
+            15,
+            17,
+            570,
+            321
+          ],
+          "relevant": [
+            511
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.25,
+          "latency_ms": 16.6177999926731,
+          "excluded": false
+        },
+        {
+          "query_id": "q07",
+          "query_text": "Mrs. Bennet calls her daughter a stubborn, headstrong girl",
+          "retrieved": [
+            584,
+            179,
+            69,
+            622,
+            582,
+            77,
+            62,
+            585,
+            38,
+            60
+          ],
+          "relevant": [
+            187
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 17.43129998794757,
+          "excluded": false
+        },
+        {
+          "query_id": "q08",
+          "query_text": "Elizabeth is mortified into silence during Mr. Collins's proposal",
+          "retrieved": [
+            204,
+            595,
+            693,
+            649,
+            618,
+            548,
+            655,
+            617,
+            581,
+            669
+          ],
+          "relevant": [
+            208,
+            209
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 13.304399995831773,
+          "excluded": false
+        },
+        {
+          "query_id": "q09",
+          "query_text": "Elizabeth admires the woods surrounding the Pemberley estate",
+          "retrieved": [
+            381,
+            378,
+            379,
+            397,
+            382,
+            280,
+            239,
+            237,
+            281,
+            426
+          ],
+          "relevant": [
+            381
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 14.244999998481944,
+          "excluded": false
+        },
+        {
+          "query_id": "q10",
+          "query_text": "Someone praised for being able to do things quickly and efficiently",
+          "retrieved": [
+            328,
+            323,
+            392,
+            113,
+            282,
+            399,
+            692,
+            61,
+            525,
+            16
+          ],
+          "relevant": [
+            289
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 12.765899999067187,
+          "excluded": false
+        },
+        {
+          "query_id": "q11",
+          "query_text": "Her painful feelings became even more acute",
+          "retrieved": [
+            209,
+            798,
+            134,
+            129,
+            625,
+            742,
+            112,
+            626,
+            781,
+            351
+          ],
+          "relevant": [
+            781
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.1111111111111111,
+          "latency_ms": 12.216200004331768,
+          "excluded": false
+        },
+        {
+          "query_id": "q12",
+          "query_text": "A discussion of how vanity and pride differ from one another",
+          "retrieved": [
+            245,
+            244,
+            308,
+            536,
+            111,
+            254,
+            789,
+            112,
+            247,
+            215
+          ],
+          "relevant": [
+            244,
+            245
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.4,
+            "10": 0.2
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 14.089600008446723,
+          "excluded": false
+        },
+        {
+          "query_id": "q13",
+          "query_text": "Facing a distressing choice between two bad options",
+          "retrieved": [
+            346,
+            457,
+            502,
+            453,
+            605,
+            22,
+            769,
+            728,
+            606,
+            154
+          ],
+          "relevant": [
+            587
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 15.919099998427555,
+          "excluded": false
+        },
+        {
+          "query_id": "q14",
+          "query_text": "A character is remembered as the wisest and best man someone knew",
+          "retrieved": [
+            392,
+            389,
+            772,
+            409,
+            348,
+            64,
+            536,
+            476,
+            524,
+            462
+          ],
+          "relevant": [
+            307
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 17.938899982254952,
+          "excluded": false
+        },
+        {
+          "query_id": "q15",
+          "query_text": "Someone reflects that they will never truly know their own temper until tested",
+          "retrieved": [
+            308,
+            532,
+            634,
+            202,
+            215,
+            633,
+            212,
+            591,
+            767,
+            523
+          ],
+          "relevant": [
+            176
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 13.311800023075193,
+          "excluded": false
+        },
+        {
+          "query_id": "q16",
+          "query_text": "Darcy admits he has behaved selfishly his entire life",
+          "retrieved": [
+            535,
+            476,
+            725,
+            533,
+            557,
+            746,
+            529,
+            157,
+            565,
+            562
+          ],
+          "relevant": [
+            214,
+            215
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 14.476300013484433,
+          "excluded": false
+        },
+        {
+          "query_id": "q17",
+          "query_text": "Soldiers from the militia are stationed near Meryton",
+          "retrieved": [
+            262,
+            478,
+            82,
+            374,
+            445,
+            261,
+            83,
+            81,
+            266,
+            240
+          ],
+          "relevant": [
+            81,
+            505
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.5
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.125,
+          "latency_ms": 14.201999991200864,
+          "excluded": false
+        },
+        {
+          "query_id": "q18",
+          "query_text": "The Bennet family estate is entailed away to a male heir",
+          "retrieved": [
+            261,
+            628,
+            322,
+            512,
+            316,
+            649,
+            506,
+            57,
+            336,
+            185
+          ],
+          "relevant": [
+            315
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 13.861200015526265,
+          "excluded": false
+        }
+      ]
+    },
+    "hybrid+rerank": {
+      "retriever": "hybrid+rerank",
+      "n_queries": 18,
+      "n_excluded": 0,
+      "mrr": 0.2996031746031746,
+      "p50_latency_ms": 124.16189999203198,
+      "p95_latency_ms": 256.33709999965504,
+      "recall_at_k": {
+        "5": 0.3333333333333333,
+        "10": 0.3888888888888889
+      },
+      "precision_at_k": {
+        "5": 0.07777777777777778,
+        "10": 0.044444444444444446
+      },
+      "per_query": [
+        {
+          "query_id": "q01",
+          "query_text": "The famous opening line about a wealthy single man wanting a wife",
+          "retrieved": [
+            32,
+            33,
+            370,
+            573,
+            683,
+            719,
+            31,
+            618,
+            433,
+            41
+          ],
+          "relevant": [
+            31
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.14285714285714285,
+          "latency_ms": 1306.4375999965705,
+          "excluded": false
+        },
+        {
+          "query_id": "q02",
+          "query_text": "Mrs. Bennet excitedly tells her husband that Netherfield has been rented",
+          "retrieved": [
+            32,
+            145,
+            310,
+            144,
+            120,
+            50,
+            77,
+            656,
+            61,
+            311
+          ],
+          "relevant": [
+            32
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 104.62170001119375,
+          "excluded": false
+        },
+        {
+          "query_id": "q03",
+          "query_text": "Darcy passionately declares his love and admiration despite his objections",
+          "retrieved": [
+            750,
+            736,
+            344,
+            723,
+            733,
+            425,
+            22,
+            142,
+            157,
+            139
+          ],
+          "relevant": [
+            740
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 105.45560001628473,
+          "excluded": false
+        },
+        {
+          "query_id": "q04",
+          "query_text": "Darcy leaves abruptly after his marriage proposal is refused",
+          "retrieved": [
+            142,
+            78,
+            420,
+            750,
+            786,
+            193,
+            104,
+            187,
+            661,
+            103
+          ],
+          "relevant": [
+            49
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 105.0567000056617,
+          "excluded": false
+        },
+        {
+          "query_id": "q05",
+          "query_text": "Jane says she is the happiest person in the world after getting engaged",
+          "retrieved": [
+            169,
+            149,
+            88,
+            228,
+            170,
+            481,
+            372,
+            134,
+            247,
+            168
+          ],
+          "relevant": [
+            228
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 0.25,
+          "latency_ms": 108.49569999845698,
+          "excluded": false
+        },
+        {
+          "query_id": "q06",
+          "query_text": "A description of Mr. Collins as lacking good sense",
+          "retrieved": [
+            511,
+            691,
+            18,
+            549,
+            802,
+            719,
+            17,
+            15,
+            321,
+            656
+          ],
+          "relevant": [
+            511
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 174.73959998460487,
+          "excluded": false
+        },
+        {
+          "query_id": "q07",
+          "query_text": "Mrs. Bennet calls her daughter a stubborn, headstrong girl",
+          "retrieved": [
+            585,
+            584,
+            50,
+            166,
+            582,
+            69,
+            622,
+            119,
+            521,
+            60
+          ],
+          "relevant": [
+            187
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 256.33709999965504,
+          "excluded": false
+        },
+        {
+          "query_id": "q08",
+          "query_text": "Elizabeth is mortified into silence during Mr. Collins's proposal",
+          "retrieved": [
+            595,
+            549,
+            716,
+            695,
+            618,
+            700,
+            333,
+            616,
+            608,
+            581
+          ],
+          "relevant": [
+            208,
+            209
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 134.67500000842847,
+          "excluded": false
+        },
+        {
+          "query_id": "q09",
+          "query_text": "Elizabeth admires the woods surrounding the Pemberley estate",
+          "retrieved": [
+            381,
+            378,
+            379,
+            239,
+            382,
+            397,
+            441,
+            237,
+            23,
+            280
+          ],
+          "relevant": [
+            381
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 117.00219998601824,
+          "excluded": false
+        },
+        {
+          "query_id": "q10",
+          "query_text": "Someone praised for being able to do things quickly and efficiently",
+          "retrieved": [
+            392,
+            692,
+            113,
+            643,
+            323,
+            647,
+            61,
+            282,
+            159,
+            80
+          ],
+          "relevant": [
+            289
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 125.43040001764894,
+          "excluded": false
+        },
+        {
+          "query_id": "q11",
+          "query_text": "Her painful feelings became even more acute",
+          "retrieved": [
+            781,
+            134,
+            626,
+            798,
+            742,
+            209,
+            575,
+            740,
+            413,
+            112
+          ],
+          "relevant": [
+            781
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.2,
+            "10": 0.1
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 117.22590000135824,
+          "excluded": false
+        },
+        {
+          "query_id": "q12",
+          "query_text": "A discussion of how vanity and pride differ from one another",
+          "retrieved": [
+            245,
+            308,
+            244,
+            789,
+            536,
+            307,
+            111,
+            254,
+            425,
+            635
+          ],
+          "relevant": [
+            244,
+            245
+          ],
+          "recall_at_k": {
+            "5": 1.0,
+            "10": 1.0
+          },
+          "precision_at_k": {
+            "5": 0.4,
+            "10": 0.2
+          },
+          "reciprocal_rank": 1.0,
+          "latency_ms": 127.20879999687895,
+          "excluded": false
+        },
+        {
+          "query_id": "q13",
+          "query_text": "Facing a distressing choice between two bad options",
+          "retrieved": [
+            346,
+            618,
+            638,
+            453,
+            154,
+            457,
+            502,
+            775,
+            769,
+            606
+          ],
+          "relevant": [
+            587
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 123.18530000629835,
+          "excluded": false
+        },
+        {
+          "query_id": "q14",
+          "query_text": "A character is remembered as the wisest and best man someone knew",
+          "retrieved": [
+            392,
+            462,
+            101,
+            55,
+            409,
+            669,
+            538,
+            64,
+            389,
+            490
+          ],
+          "relevant": [
+            307
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 124.16189999203198,
+          "excluded": false
+        },
+        {
+          "query_id": "q15",
+          "query_text": "Someone reflects that they will never truly know their own temper until tested",
+          "retrieved": [
+            585,
+            308,
+            533,
+            215,
+            767,
+            634,
+            532,
+            591,
+            633,
+            212
+          ],
+          "relevant": [
+            176
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 122.44720000308007,
+          "excluded": false
+        },
+        {
+          "query_id": "q16",
+          "query_text": "Darcy admits he has behaved selfishly his entire life",
+          "retrieved": [
+            476,
+            530,
+            533,
+            746,
+            59,
+            565,
+            748,
+            349,
+            535,
+            157
+          ],
+          "relevant": [
+            214,
+            215
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 131.03920000139624,
+          "excluded": false
+        },
+        {
+          "query_id": "q17",
+          "query_text": "Soldiers from the militia are stationed near Meryton",
+          "retrieved": [
+            262,
+            446,
+            374,
+            478,
+            270,
+            114,
+            515,
+            596,
+            530,
+            83
+          ],
+          "relevant": [
+            81,
+            505
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 137.56699999794364,
+          "excluded": false
+        },
+        {
+          "query_id": "q18",
+          "query_text": "The Bennet family estate is entailed away to a male heir",
+          "retrieved": [
+            261,
+            316,
+            628,
+            322,
+            323,
+            512,
+            32,
+            232,
+            506,
+            483
+          ],
+          "relevant": [
+            315
+          ],
+          "recall_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "precision_at_k": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "reciprocal_rank": 0.0,
+          "latency_ms": 125.13870000839233,
+          "excluded": false
+        }
+      ]
+    }
+  }
+}

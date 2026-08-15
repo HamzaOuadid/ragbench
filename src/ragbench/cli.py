@@ -10,6 +10,7 @@ from ragbench.embed import DEFAULT_MODEL
 from ragbench.eval import evaluate as evaluate_fn
 from ragbench.gate import check_regression, load_json, parse_fail_below
 from ragbench.ingest import ingest as ingest_fn
+from ragbench.report import load_eval_json, render
 from ragbench.storage import Index
 
 app = typer.Typer(help="Benchmark dense vs. sparse vs. hybrid vs. reranked retrieval.")
@@ -79,6 +80,23 @@ def _print_comparison_table(result) -> None:
             + [f"{r.mrr:.3f}", f"{r.p50_latency_ms:.1f}", f"{r.p95_latency_ms:.1f}"]
         )
         typer.echo("  ".join(f"{c:>12}" for c in row))
+
+
+@app.command()
+def report(
+    eval_output: str = typer.Argument(..., help="JSON produced by `ragbench eval --out ...`"),
+    format: str = typer.Option("md", "--format", help="md or html"),
+    out: str = typer.Option(None, "--out", help="Write the report here (default: stdout)"),
+):
+    """Render an eval JSON result as a human-readable markdown or HTML report."""
+    result = load_eval_json(eval_output)
+    rendered = render(result, fmt=format)
+    if out:
+        with open(out, "w", encoding="utf-8") as f:
+            f.write(rendered)
+        typer.echo(f"Report written to {out}")
+    else:
+        typer.echo(rendered)
 
 
 if __name__ == "__main__":
